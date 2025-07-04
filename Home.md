@@ -1,6 +1,6 @@
 # Welcome to the Mekanism-Avaritia wiki!
 
-## Play:  
+## Gameplay:  
 #### Modules:
 Infinity Energy Unit  
 Cosmic Unit  
